@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: transparent; font-family: 'Segoe UI', -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+  .card { background:#0a0c10;border:1px solid #1a1a1a;padding:24px 20px;position:relative;transition:border-color 0.3s ease; }
+  .card:hover { border-color: rgba(200,169,110,0.4); }
+  .corner { position:absolute;top:8px;left:8px;width:8px;height:8px;border-top:1px solid #c8a96e;border-left:1px solid #c8a96e;opacity:0.4; }
+  .icon { font-size:20px;margin-bottom:12px;display:block; }
+  .title { font-size:11px;font-weight:600;color:#e8eaed;letter-spacing:1px;margin-bottom:6px; }
+  .desc { font-size:11px;color:#555e6a;line-height:1.5; }
+</style>
+</head>
+<body>
+<div style="padding:0;">
+  <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+    <span style="font-size:9px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#c8a96e;">Quick Access</span>
+    <span style="flex:1;height:1px;background:rgba(200,169,110,0.12);"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
+    <div class="card"><div class="corner"></div><span class="icon">&#x2699;</span><div class="title">MTSS</div><div class="desc">TAK Server management, client config &amp; documentation</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x2708;</span><div class="title">UAS Operations</div><div class="desc">Flight logs, platform status &amp; integration guides</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x1F4DA;</span><div class="title">Training</div><div class="desc">Course materials, syllabi &amp; certification tracking</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x1F4C4;</span><div class="title">Documents</div><div class="desc">SOPs, datasheets, compliance &amp; templates</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x1F4CA;</span><div class="title">OSINT Platform</div><div class="desc">Real-time intelligence feeds &amp; globe access</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x1F6E1;</span><div class="title">Compliance</div><div class="desc">GDPR, data protection &amp; regulatory records</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x1F4B0;</span><div class="title">Finance</div><div class="desc">Invoicing, expenses &amp; financial tracking</div></div>
+    <div class="card"><div class="corner"></div><span class="icon">&#x1F4E6;</span><div class="title">Suppliers</div><div class="desc">Vendor contacts, procurement &amp; inventory</div></div>
+  </div>
+</div>
+</body>
+</html>
